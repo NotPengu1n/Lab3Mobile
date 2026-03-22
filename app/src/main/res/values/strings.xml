@@ -1,3 +1,96 @@
 <resources>
     <string name="app_name">Lab3Mobile</string>
+    <string name="recipe_image_desc">Recipe image</string>
+    <string name="day">Day %d</string>
+
+    <string name="recipe_1_title" translatable="false">Суши</string>
+    <string name="recipe_1_short" translatable="false">Рис с рыбой и морепродуктами, завернутый в нори.</string>
+
+    <string name="recipe_2_title" translatable="false">Сашими</string>
+    <string name="recipe_2_short" translatable="false">Свежая сырая рыба, нарезанная тонкими ломтиками.</string>
+
+    <string name="recipe_3_title" translatable="false">Рамен</string>
+    <string name="recipe_3_short" translatable="false">Лапша в мясном или рыбном бульоне с добавками.</string>
+
+    <string name="recipe_4_title" translatable="false">Темпура</string>
+    <string name="recipe_4_short" translatable="false">Морепродукты и овощи в легком кляре, обжаренные во фритюре.</string>
+
+    <string name="recipe_5_title" translatable="false">Якитори</string>
+    <string name="recipe_5_short" translatable="false">Куриные шашлычки на бамбуковых шпажках.</string>
+
+    <string name="recipe_6_title" translatable="false">Окономияки</string>
+    <string name="recipe_6_short" translatable="false">Пицца по-японски с капустой, мясом и соусом.</string>
+
+    <string name="recipe_7_title" translatable="false">Такояки</string>
+    <string name="recipe_7_short" translatable="false">Шарики из теста с осьминогом внутри.</string>
+
+    <string name="recipe_8_title" translatable="false">Удон</string>
+    <string name="recipe_8_short" translatable="false">Толстая пшеничная лапша в горячем бульоне.</string>
+
+    <string name="recipe_9_title" translatable="false">Соба</string>
+    <string name="recipe_9_short" translatable="false">Гречневая лапша, подается горячей или холодной.</string>
+
+    <string name="recipe_10_title" translatable="false">Донбури</string>
+    <string name="recipe_10_short" translatable="false">Миска риса с мясом, рыбой или овощами сверху.</string>
+
+    <string name="recipe_11_title" translatable="false">Кацудон</string>
+    <string name="recipe_11_short" translatable="false">Миска риса с котлетой из свинины в яйце.</string>
+
+    <string name="recipe_12_title" translatable="false">Оядон</string>
+    <string name="recipe_12_short" translatable="false">Миска риса с курицей и яйцом в сладковатом соусе.</string>
+
+    <string name="recipe_13_title" translatable="false">Гёдза</string>
+    <string name="recipe_13_short" translatable="false">Японские пельмени с начинкой из свинины и овощей.</string>
+
+    <string name="recipe_14_title" translatable="false">Мисо-суп</string>
+    <string name="recipe_14_short" translatable="false">Суп на ферментированной соевой пасте с тофу и водорослями.</string>
+
+    <string name="recipe_15_title" translatable="false">Насу Дэнгаку</string>
+    <string name="recipe_15_short" translatable="false">Баклажаны в сладкой мисо-пасте.</string>
+
+    <string name="recipe_16_title" translatable="false">Онигири</string>
+    <string name="recipe_16_short" translatable="false">Рисовые шарики, часто с начинкой из рыбы или сливы.</string>
+
+    <string name="recipe_17_title" translatable="false">Тори Кацу</string>
+    <string name="recipe_17_short" translatable="false">Куриная котлета в панировке, обжаренная во фритюре.</string>
+
+    <string name="recipe_18_title" translatable="false">Сябу-Сябу</string>
+    <string name="recipe_18_short" translatable="false">Тонко нарезанное мясо, варится в бульоне прямо за столом.</string>
+
+    <string name="recipe_19_title" translatable="false">Сукияки</string>
+    <string name="recipe_19_short" translatable="false">Горячее блюдо с говядиной, овощами и тофу в сладком соусе.</string>
+
+    <string name="recipe_20_title" translatable="false">Унаги</string>
+    <string name="recipe_20_short" translatable="false">Угорь, приготовленный на гриле с соусом.</string>
+
+    <string name="recipe_21_title" translatable="false">Тофу</string>
+    <string name="recipe_21_short" translatable="false">Соевый творог, основа многих блюд.</string>
+
+    <string name="recipe_22_title" translatable="false">Чаванмуши</string>
+    <string name="recipe_22_short" translatable="false">Японский яичный пудинг с курицей и грибами.</string>
+
+    <string name="recipe_23_title" translatable="false">Короккэ</string>
+    <string name="recipe_23_short" translatable="false">Картофельные котлеты в панировке.</string>
+
+    <string name="recipe_24_title" translatable="false">Эби Фрай</string>
+    <string name="recipe_24_short" translatable="false">Креветки в панировке, обжаренные во фритюре.</string>
+
+    <string name="recipe_25_title" translatable="false">Омурайсу</string>
+    <string name="recipe_25_short" translatable="false">Омлет с рисом, часто с кетчупом сверху.</string>
+
+    <string name="recipe_26_title" translatable="false">Набэмоно</string>
+    <string name="recipe_26_short" translatable="false">Горячие горшочки с мясом, овощами и тофу.</string>
+
+    <string name="recipe_27_title" translatable="false">Цукэмоно</string>
+    <string name="recipe_27_short" translatable="false">Японские соленья, подаются как гарнир.</string>
+
+    <string name="recipe_28_title" translatable="false">Тамогояки</string>
+    <string name="recipe_28_short" translatable="false">Сладкий японский омлет.</string>
+
+    <string name="recipe_29_title" translatable="false">Дораяки</string>
+    <string name="recipe_29_short" translatable="false">Блинчики со сладкой пастой из красной фасоли.</string>
+
+    <string name="recipe_30_title" translatable="false">Моти</string>
+    <string name="recipe_30_short" translatable="false">Рисовые лепешки, часто подаются с пастой из красной фасоли.</string>
+
 </resources>
