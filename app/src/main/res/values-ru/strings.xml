@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Лаб. работа №3</string>
+    <string name="recipe_image_desc">Картинка рецепта</string>
+    <string name="day">День %d</string>
+</resources>
